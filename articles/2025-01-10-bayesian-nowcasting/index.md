@@ -8,6 +8,8 @@ keywords:
   - Surveillance
 ---
 
+<a class="back-to-blog" href="../../articles/">Back to blog</a>
+
 # The reporting-delay problem
 
 Surveillance dashboards often show fewer cases for the most recent dates

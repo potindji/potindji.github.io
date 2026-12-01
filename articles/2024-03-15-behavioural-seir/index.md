@@ -8,6 +8,8 @@ keywords:
   - SEIR
 ---
 
+<a class="back-to-blog" href="../../articles/">Back to blog</a>
+
 # Motivation
 
 Second and third waves do not always require a new variant or a change in

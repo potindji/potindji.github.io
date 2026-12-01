@@ -43,3 +43,6 @@ static output from the build, run:
 ```bash
 python3 -m http.server 3000 --directory _build/html
 ```
+
+Article author names and ORCID values are visual placeholders; replace them
+with verified contributor details before publishing.

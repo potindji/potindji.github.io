@@ -1,0 +1,16 @@
+.back-to-blog {
+  display: inline-block;
+  margin: 0 0 1.5rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #1a5276;
+  border-radius: 0.35rem;
+  color: #1a5276;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-to-blog:hover {
+  background-color: #1a5276;
+  color: #fff;
+  text-decoration: none;
+}

@@ -1,12 +1,24 @@
 version: 1
 project:
   title: Generative Agent-Based Models for Epidemic Simulation
+  subtitle: An entity-component architecture for modelling heterogeneous behaviour and social contact.
+  date: 2025-06-01
+  banner: ../../images/article-banner.png
+  authors:
+    - name: Example Author
+      orcid: 0000-0000-0000-0001
+    - name: Sample Researcher
+      orcid: 0000-0000-0000-001X
+    - name: Placeholder Analyst
+      orcid: 0000-0000-0000-0028
   toc:
     - file: index.md
 site:
+  title: The Pathogen and The Code
   template: https://github.com/myst-templates/article-theme/archive/4acce1eba558b301c2aadca99a7804aa6e294e1e.zip
   options:
     logo: ../../images/logo.svg
     logo_text: The Pathogen and The Code
     logo_url: /
     folders: true
+    style: ../../article.css

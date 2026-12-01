@@ -8,6 +8,8 @@ keywords:
   - Epidemic simulation
 ---
 
+<a class="back-to-blog" href="../../articles/">Back to blog</a>
+
 # Why model behaviour?
 
 Agent-based epidemic models represent individual people and their interactions.

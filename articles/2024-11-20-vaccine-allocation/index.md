@@ -8,6 +8,8 @@ keywords:
   - Population structure
 ---
 
+<a class="back-to-blog" href="../../articles/">Back to blog</a>
+
 # The allocation question
 
 When vaccine supply is limited, should doses go first to people at greatest
