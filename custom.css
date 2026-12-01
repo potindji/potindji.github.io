@@ -1,0 +1,55 @@
+:root {
+  --pathogen-primary: #1a5276;
+  --pathogen-accent: #117a65;
+  --pathogen-sage: #d5e8d4;
+  --pathogen-sand: #f6f5f3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  color: var(--pathogen-primary);
+}
+
+a:hover {
+  color: var(--pathogen-accent);
+}
+
+.navbar {
+  background-color: var(--pathogen-sand);
+}
+
+.navbar img,
+.myst-site-logo {
+  max-height: 3.5rem;
+  width: auto;
+}
+
+.myst-card {
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.myst-card:hover {
+  border-color: var(--pathogen-accent);
+}
+
+.myst-card-header {
+  color: var(--pathogen-primary);
+  font-weight: 700;
+}
+
+.myst-fm-downloads-dropdown {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .myst-card {
+    transition: none;
+  }
+}

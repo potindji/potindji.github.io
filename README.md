@@ -1,0 +1,34 @@
+# The Pathogen and The Code
+
+An epidemiology blog authored in MyST Markdown and built as a static site with
+the MyST CLI and `book-theme`.
+
+## Project structure
+
+- `index.md` is the landing page and featured-article gallery.
+- `about/` and `people/` contain project and contributor information.
+- `research/` contains the research overview and five topic pages.
+- `publications/` is the scholarly publication section.
+- `articles/` contains dated, long-form epidemiology posts.
+- `share-your-science/` contains the submission guide and episode index.
+- `codes/` and `contact/` provide software and contact sections.
+- `myst.yml` configures navigation, theme, and site metadata.
+- `custom.css` contains small theme and page-specific styling adjustments.
+
+## Local development
+
+Requires Node.js 22 or newer.
+
+```bash
+npm ci
+npm start
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+The generated site is written to `_build/html/`. Edit `myst.yml` to update the
+site navigation and add new articles under `articles/`.

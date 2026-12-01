@@ -1,0 +1,48 @@
+version: 1
+project:
+  title: The Pathogen and The Code
+  subtitle: Epidemiology, mathematical modelling, and reproducible research
+  description: Stories and methods at the intersection of infectious disease epidemiology and code.
+  copyright: '2026'
+  keywords:
+    - Epidemiology
+    - Infectious diseases
+    - Mathematical modelling
+    - Reproducible research
+  github: potindji/potindji.github.io
+  exclude:
+    - _build
+    - node_modules
+    - Epi_Portfolio
+    - Epi_Portfolio/**
+  toc:
+    - file: index.md
+    - file: about/index.md
+      children:
+        - file: people/index.md
+    - file: research/index.md
+      children:
+        - file: research/mathematical-modelling/index.md
+        - file: research/statistical-inference/index.md
+        - file: research/machine-learning/index.md
+        - file: research/agent-based-models/index.md
+        - file: research/vaccine-policy/index.md
+    - file: publications/index.md
+    - file: articles/index.md
+      children:
+        - pattern: articles/*/index.md
+          hidden: true
+    - file: share-your-science/index.md
+      children:
+        - file: share-your-science/episodes/index.md
+    - file: codes/index.md
+    - file: contact/index.md
+site:
+  template: book-theme
+  title: The Pathogen and The Code
+  options:
+    style: custom.css
+    logo: images/logo.svg
+    folders: true
+  parts:
+    primary_sidebar_footer: ''
