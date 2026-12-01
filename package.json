@@ -2,7 +2,7 @@
   "name": "field-notes-myst-blog",
   "private": true,
   "scripts": {
-    "build": "myst build --html",
+    "build": "myst build --html && node scripts/build-articles.mjs",
     "start": "myst start"
   },
   "devDependencies": {
