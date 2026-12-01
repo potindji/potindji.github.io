@@ -30,8 +30,14 @@ project:
     - file: publications/index.md
     - file: articles/index.md
       children:
-        - pattern: articles/*/index.md
-          hidden: true
+        - url: articles/2024-03-15-behavioural-seir/
+          title: 'Extending the SEIR Framework: Behavioural Feedbacks and Multiple Waves'
+        - url: articles/2024-11-20-vaccine-allocation/
+          title: Vaccine Allocation Under Heterogeneous Population Structure
+        - url: articles/2025-01-10-bayesian-nowcasting/
+          title: Bayesian Nowcasting with Right-Truncated Surveillance Data
+        - url: articles/2025-06-01-gabm-ecs/
+          title: Generative Agent-Based Models for Epidemic Simulation
     - file: share-your-science/index.md
       children:
         - file: share-your-science/episodes/index.md
