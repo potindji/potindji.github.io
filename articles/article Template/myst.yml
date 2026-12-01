@@ -1,16 +1,12 @@
 version: 1
 project:
-  title: Vaccine Allocation Under Heterogeneous Population Structure
-  subtitle: Population structure and supply constraints shape the trade-offs involved in vaccine prioritisation.
-  date: 2024-11-20
+  title: Replace with Article Title
+  subtitle: Replace with a concise article subtitle.
+  date: 2026-01-01
   banner: ../../images/article-banner.png
   authors:
-    - name: Example Author
-      orcid: 0000-0000-0000-0001
-    - name: Sample Researcher
-      orcid: 0000-0000-0000-001X
-    - name: Placeholder Analyst
-      orcid: 0000-0000-0000-0028
+    - name: Replace with Author Name
+      orcid: 0000-0000-0000-0000
   license:
     content: CC-BY-SA-4.0
     code: MIT

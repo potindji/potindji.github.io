@@ -12,5 +12,3 @@ and assumptions about transmission and protection.
 
 Related topics include age-structured allocation, booster timing, intervention
 evaluation, and health-economic measures.
-
-Read the article on [vaccine allocation under heterogeneous population structure](../../articles/2024-11-20-vaccine-allocation).

@@ -11,6 +11,8 @@ the MyST CLI and `book-theme`.
 - `publications/` is the scholarly publication section.
 - `articles/` contains the article listing and dated, long-form epidemiology
   posts. Each post has its own MyST project config and uses `article-theme`.
+- `articles/article Template/` contains a copy-ready article starter with
+  example MyST blocks, code, equations, and figures.
 - `share-your-science/` contains the submission guide and episode index.
 - `codes/` and `contact/` provide software and contact sections.
 - `myst.yml` configures navigation, theme, and site metadata.
@@ -34,8 +36,11 @@ npm run build
 The generated site is written to `_build/html/`. The build combines the main
 `book-theme` site with separately built article-theme pages at
 `/articles/<article>/`. Each article pins a compatible article-theme template
-revision. Edit `myst.yml` to update the main site navigation and add new
-articles under `articles/`.
+revision. Copy `articles/article Template/` to a new dated, kebab-case folder
+under `articles/`, then replace the metadata and example content. The build
+script skips the template folder and builds article folders with a `myst.yml`.
+Edit `myst.yml`, `index.md`, and `articles/index.md` to add the new article to
+the site navigation and listings.
 
 `npm start` runs the live MyST development server. To preview the combined
 static output from the build, run:

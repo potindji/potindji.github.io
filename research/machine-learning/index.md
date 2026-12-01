@@ -12,5 +12,3 @@ and generative approaches to agent behaviour.
 
 Models should be evaluated with attention to data quality, uncertainty,
 generalisation across settings, and their intended public-health use.
-
-Read about [generative agent-based epidemic simulation](../../articles/2025-06-01-gabm-ecs).

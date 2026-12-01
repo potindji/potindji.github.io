@@ -13,5 +13,3 @@ transmission explicit.
 Areas of interest include behavioural feedback, network topology, policy
 interventions, and architectures that separate agent state from simulation
 logic.
-
-Read the [generative agent-based modelling article](../../articles/2025-06-01-gabm-ecs).
