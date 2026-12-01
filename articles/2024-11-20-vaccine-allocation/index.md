@@ -17,6 +17,9 @@ risk of severe disease, or to groups with high contact rates who may contribute
 more to transmission? The answer depends on the objective, supply level,
 population structure, and assumptions about vaccine protection.
 
+COVID-19 vaccine allocation models illustrate how efficacy and supply affect
+prioritisation strategies ([Matrajt et al., 2021](https://doi.org/10.1126/sciadv.abf1374)).
+
 # An age-structured model
 
 Partition the population into $n$ age groups. Let $C_{ij}$ describe contacts
@@ -52,3 +55,14 @@ Contact-targeting may reduce transmission when supply is very constrained,
 while prioritising groups at high risk may avert more deaths. These are
 model-dependent trade-offs, not universal thresholds; decision-makers should
 examine uncertainty, feasibility, and equity alongside predicted outcomes.
+
+# Data availability
+
+No empirical datasets or simulation results were used or generated for this
+conceptual article.
+
+# References
+
+- Matrajt, L., Eaton, J., Leung, T., & Brown, E. R. (2021). [Vaccine
+  optimization for COVID-19: Who to vaccinate first?](https://doi.org/10.1126/sciadv.abf1374).
+  *Science Advances, 7*(6), eabf1374.

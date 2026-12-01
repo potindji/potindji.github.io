@@ -16,6 +16,9 @@ Surveillance dashboards often show fewer cases for the most recent dates
 because some infections have not yet been reported. This right truncation can
 look like a sudden decline even when transmission has not changed.
 
+Bayesian smoothing has been used to estimate current epidemic activity from
+incomplete reporting data ([McGough et al., 2020](https://doi.org/10.1371/journal.pcbi.1007735)).
+
 # A hierarchical model
 
 Let $n_{t,d}$ be the number of cases with onset date $t$ reported after delay
@@ -63,3 +66,16 @@ model {
 Nowcasts are only as useful as their data and assumptions. Reporting
 mechanisms can change, recent observations may be sparse, and estimates should
 be presented with uncertainty intervals rather than as exact counts.
+
+# Data availability
+
+No real-world surveillance data were used or analysed for this conceptual
+article. The Stan code is an illustrative template; no incidence estimates
+were generated.
+
+# References
+
+- McGough, S. F., Johansson, M. A., Lipsitch, M., & Menzies, N. A. (2020).
+  [Nowcasting by Bayesian Smoothing: A flexible, generalizable model for
+  real-time epidemic tracking](https://doi.org/10.1371/journal.pcbi.1007735).
+  *PLOS Computational Biology, 16*(4), e1007735.

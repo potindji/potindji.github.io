@@ -11,6 +11,11 @@ project:
       orcid: 0000-0000-0000-001X
     - name: Placeholder Analyst
       orcid: 0000-0000-0000-0028
+  license:
+    content: CC-BY-SA-4.0
+    code: MIT
+  open_access: true
+  github: https://github.com/potindji/potindji.github.io
   toc:
     - file: index.md
 site:

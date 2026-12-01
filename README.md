@@ -46,3 +46,6 @@ python3 -m http.server 3000 --directory _build/html
 
 Article author names and ORCID values are visual placeholders; replace them
 with verified contributor details before publishing.
+
+Article text and figures are marked CC BY-SA 4.0, and code examples are marked
+MIT. The root `LICENSE` covers the repository's software.

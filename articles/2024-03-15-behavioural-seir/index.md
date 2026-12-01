@@ -38,6 +38,9 @@ When cases rise, people may reduce contacts or take other precautions. When
 cases fall, those precautions may relax. This feedback can reshape epidemic
 trajectories and create conditions for later resurgences.
 
+[Models of infectious disease spread have examined the effects of adaptive
+human behaviour](https://doi.org/10.1098/rsif.2010.0142).
+
 # A simple simulation
 
 The following R outline compares three behavioural-sensitivity values in an
@@ -67,3 +70,15 @@ for (kappa in c(0, 5, 20)) {
 In this model, stronger behavioural feedback can reduce the initial peak.
 Whether it produces later waves depends on the assumptions about how behaviour
 changes over time; the outcome is not guaranteed by the equation alone.
+
+# Data availability
+
+No empirical data were used or generated for this conceptual article. The
+equations and R code outline are illustrative.
+
+# References
+
+- Funk, S., Salathé, M., & Jansen, V. A. A. (2010). [Modelling the influence
+  of human behaviour on the spread of infectious diseases: a
+  review](https://doi.org/10.1098/rsif.2010.0142). *Journal of the Royal
+  Society Interface, 7*(50), 1247-1256.

@@ -16,6 +16,8 @@ Agent-based epidemic models represent individual people and their interactions.
 Behaviour is often represented with fixed rules. Generative approaches explore
 whether context-sensitive decisions can instead be represented using agents
 with different health states, histories, and social connections.
+Generative agents have been explored as simulated human-behaviour systems
+([Park et al., 2023](https://doi.org/10.1145/3586183.3606763)).
 
 Such approaches are experimental. A language model does not automatically
 produce realistic behaviour, and simulations require careful validation,
@@ -57,3 +59,15 @@ def build_agent_context(profile, disease, memory, community):
 Any generated decision must be treated as a model assumption, not an
 observation about real people. Evaluation should measure sensitivity to
 prompts, model versions, randomness, and alternative behavioural assumptions.
+
+# Data availability
+
+No individual-level data or simulation outputs were used or generated for
+this conceptual article. The code example is illustrative.
+
+# References
+
+- Park, J. S., O'Brien, J. C., Cai, C. J., Morris, M. R., Liang, P., &
+  Bernstein, M. S. (2023). [Generative Agents: Interactive Simulacra of Human
+  Behavior](https://doi.org/10.1145/3586183.3606763). *Proceedings of the 36th
+  Annual ACM Symposium on User Interface Software and Technology*.
