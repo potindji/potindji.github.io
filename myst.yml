@@ -42,8 +42,8 @@ site:
   title: The Pathogen and The Code
   options:
     style: custom.css
-    logo: images/logo.svg
-    favicon: noun_codingcode_6874304.svg
+    logo: images/noun_codingcode_6874304.svg
+    favicon: images/noun_codingcode_6874304.svg
     folders: true
   parts:
     primary_sidebar_footer: ''

@@ -22,7 +22,7 @@ site:
   title: The Pathogen and The Code
   template: https://github.com/myst-templates/article-theme/archive/4acce1eba558b301c2aadca99a7804aa6e294e1e.zip
   options:
-    logo: ../../images/logo.svg
+    logo: ../../images/noun_codingcode_6874304.svg
     logo_text: The Pathogen and The Code
     logo_url: /
     folders: true
