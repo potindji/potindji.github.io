@@ -43,6 +43,7 @@ site:
   options:
     style: custom.css
     logo: images/logo.svg
+    favicon: noun_codingcode_6874304.svg
     folders: true
   parts:
     primary_sidebar_footer: ''
