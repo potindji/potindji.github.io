@@ -1,6 +1,6 @@
 ---
 title: The Pathogen and The Code
-subtitle: Epidemiology, mathematical modelling, and reproducible research.
+# subtitle: Epidemiology, mathematical modelling, and reproducible research.
 description: Stories and methods at the intersection of infectious disease epidemiology and code.
 ---
 
