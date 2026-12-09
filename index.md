@@ -12,15 +12,6 @@ The Pathogen and The Code is a home for clear, reproducible stories about
 infectious disease research: how outbreaks spread, how we learn from imperfect
 data, and how computational tools can inform public health.
 
-## Explore
-
-- [About](about/index.md)
-- [Research](research/index.md)
-- [Publications](publications/index.md)
-- [Share your science](share-your-science/index.md)
-
----
-
 ## Articles
 
 ::::{grid} 1 1 2 2

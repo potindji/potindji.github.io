@@ -27,6 +27,127 @@ a:hover {
   width: auto;
 }
 
+.myst-top-nav-menu-button {
+  display: none !important;
+}
+
+.myst-primary-sidebar {
+  position: sticky !important;
+  top: 60px !important;
+  z-index: 20 !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: none !important;
+  max-height: none !important;
+  overflow: visible !important;
+  pointer-events: auto !important;
+  background-color: var(--myst-color-bg);
+  border-bottom: 1px solid var(--myst-color-border);
+}
+
+.myst-primary-sidebar-pointer,
+.myst-primary-sidebar-nav {
+  display: block !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  padding: 0 !important;
+  pointer-events: auto !important;
+}
+
+.myst-primary-sidebar-topnav,
+.myst-primary-sidebar-nav > .my-3,
+.myst-primary-sidebar-footer {
+  display: none !important;
+}
+
+.myst-primary-sidebar-toc {
+  display: block !important;
+  max-width: none !important;
+  margin: 0 !important;
+  overflow: visible !important;
+}
+
+.myst-toc {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 1rem;
+  row-gap: 0.25rem;
+  width: 100% !important;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0.45rem 1rem !important;
+}
+
+.myst-toc > a[title="The Pathogen and The Code"] {
+  display: none !important;
+}
+
+.myst-toc > a {
+  display: inline-flex !important;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0.6rem 0.75rem !important;
+  border-radius: 0.5rem;
+  white-space: nowrap;
+}
+
+.myst-toc > a[title="Publications"],
+.myst-toc > a[title="Codes"] {
+  margin-right: 1rem !important;
+}
+
+.myst-toc > div {
+  position: relative;
+  width: auto !important;
+}
+
+.myst-toc .myst-toc-item {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.myst-toc .myst-toc-item > a {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.5rem;
+  white-space: nowrap;
+}
+
+.myst-toc .myst-toc-item > button {
+  padding: 0 0.5rem;
+}
+
+.myst-toc .collapsible-content {
+  position: absolute;
+  top: calc(100% + 0.25rem);
+  left: 0;
+  z-index: 30;
+  min-width: 17rem;
+  max-width: min(90vw, 26rem);
+  max-height: 70vh;
+  overflow: auto;
+  padding: 0.4rem !important;
+  border: 1px solid var(--myst-color-border);
+  border-radius: 0.5rem;
+  background-color: var(--myst-color-bg);
+  box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 15%);
+}
+
+.myst-toc .collapsible-content[hidden] {
+  display: none !important;
+}
+
+.myst-toc .collapsible-content:not([hidden]) {
+  display: block !important;
+}
+
+.myst-toc .collapsible-content .myst-toc-item > a {
+  white-space: normal;
+}
+
 .myst-card {
   transition: border-color 150ms ease, box-shadow 150ms ease;
 }

@@ -27,7 +27,6 @@ project:
         - file: research/machine-learning/index.md
         - file: research/agent-based-models/index.md
         - file: research/vaccine-policy/index.md
-    - file: publications/index.md
     - file: articles/index.md
       children:
         - url: articles/2025-01-10-bayesian-nowcasting/
@@ -35,6 +34,7 @@ project:
     - file: share-your-science/index.md
       children:
         - file: share-your-science/episodes/index.md
+    - file: publications/index.md
     - file: codes/index.md
     - file: contact/index.md
 site:
